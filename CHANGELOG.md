@@ -40,6 +40,8 @@ a minor version may change how commands behave.
   `setlocale` warnings, leading with `LC_ALL` updates or unsetting `LC_ALL`
   and keeping warnings from hiding more specific clues such as a missing
   program. Thanks to Rishi Yadav (@Rishi9105), in #142.
+- Clues when cmd or PowerShell cannot find a program, naming the missing program
+  in `summary` and `explain` (by @salamrocky123, #170).
 
 ### Changed
 - whynot runs your command fewer times when two or more differences cause a failure
