@@ -447,7 +447,7 @@ func missingProgram(output string, code int, c Context) string {
 		all := re.FindAllStringSubmatch(output, -1)
 		for i := len(all) - 1; i >= 0; i-- {
 			name, match := all[i][1], all[i][0]
-			sure := code == 127 || strings.Contains(match, "command not found") || strings.Contains(match, "Unknown command") || strings.Contains(match, "executable file not found")
+			sure := code == 127 || strings.Contains(match, "command not found") || strings.Contains(match, "Unknown command") || strings.Contains(match, "executable file not found") || strings.Contains(match, "is not recognized")
 			if _, err := lookPath(name, c); sure && err != nil {
 				return name
 			}
